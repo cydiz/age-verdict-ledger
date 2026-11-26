@@ -1,0 +1,1 @@
+Age Verdict Ledger performs arithmetic in the open tab. It requests no browser permissions, sends no inputs, sets no cookies and keeps no history. Download JSON explicitly saves your two inputs and comparison on your device. Closing the popup clears its fields. Following the quiz link opens a separate website governed by its own privacy policy.

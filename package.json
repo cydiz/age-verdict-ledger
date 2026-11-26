@@ -1,0 +1,1 @@
+{"name":"age-verdict-ledger","version":"1.0.0","description":"Compare a nostalgia quiz age guess with a calibration and export the signed difference.","license":"MIT","bin":{"age-verdict":"cli.mjs"},"files":["cli.mjs","compare.mjs"],"engines":{"node":">=18"},"homepage":"https://iknowyourage.co/"}
